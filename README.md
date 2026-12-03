@@ -1,17 +1,29 @@
-# Naive Bayes Spam Classifier (Streamlit)
+# Email Category Classifier
 
-BY M VENKAT NAIK, LinkedIn, Bytexl
+A Streamlit app that trains a Multinomial Naive Bayes model to sort sample emails into six categories: Primary, Promotions, Social, Updates, Spam, and Trash. The included dataset has 20 labeled examples per category.
 
-A small Streamlit app that trains a Multinomial Naive Bayes model on a 40-email
-dataset (20 spam, 20 ham) and predicts whether a new email is spam.
+## Features
+
+- Filter and search the labeled dataset.
+- Adjust the test split, smoothing strength, random seed, and low-confidence review threshold.
+- Inspect held-out accuracy, a confusion matrix, per-category metrics, and class priors.
+- Classify sample or custom email text with category probabilities and token likelihoods.
+- Review low-confidence predictions before sorting.
+
+Trash is a text classification category in this demo. The app does not connect to an inbox or delete messages.
 
 ## Run
+
 ```bash
+python -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Structure
-- `app.py`: the Streamlit app (dataset, train/evaluate, predict tabs)
-- `data/emails.csv`: labelled emails (`text`, `label`)
-- `.streamlit/config.toml`: maroon and black theme
+## Project files
+
+- `app.py`: Streamlit interface, model training, evaluation, and classification.
+- `data/emails.csv`: labeled email text (`text`, `label`).
+- `.streamlit/config.toml`: Streamlit theme configuration.
+- `requirements.txt`: Python dependencies.

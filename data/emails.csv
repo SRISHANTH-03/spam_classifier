@@ -1,41 +1,121 @@
 text,label
-win a free prize now,spam
-free offer just for you,spam
-claim your free gift today,spam
-limited offer buy now,spam
-congratulations you won cash prize,spam
-get cheap loans fast,spam
-free entry win cash now,spam
-exclusive offer click here,spam
-earn money fast free,spam
-urgent offer claim your prize,spam
-you have been selected for a free vacation,spam
-buy one get one free offer,spam
-cheap meds online no prescription,spam
-win big cash prize today,spam
-act now limited time offer,spam
-free trial click to claim,spam
-lowest price guaranteed buy now,spam
-you won a free gift card,spam
-make money from home fast,spam
-final notice claim your reward now,spam
-meeting at 10 am tomorrow,ham
-please review the project report,ham
-lunch with the team today,ham
-can we reschedule the call,ham
-see attached notes from class,ham
-happy birthday have a great day,ham
-dinner at home tonight,ham
-assignment due on friday,ham
-thanks for your help yesterday,ham
-schedule the project meeting,ham
-are you free for a call this afternoon,ham
-the report is ready for review,ham
-let us catch up over coffee,ham
-please send the meeting agenda,ham
-reminder team standup at 9 am,ham
-notes from yesterday's lecture attached,ham
-can you share the project files,ham
-see you at the gym tomorrow,ham
-the exam schedule is posted,ham
-thanks for the update on the budget,ham
+win a free prize now,Spam
+free offer just for you,Spam
+claim your free gift today,Spam
+limited offer buy now,Spam
+congratulations you won cash prize,Spam
+get cheap loans fast,Spam
+free entry win cash now,Spam
+exclusive offer click here,Spam
+earn money fast free,Spam
+urgent offer claim your prize,Spam
+you have been selected for a free vacation,Spam
+buy one get one free offer,Spam
+cheap meds online no prescription,Spam
+win big cash prize today,Spam
+act now limited time offer,Spam
+free trial click to claim,Spam
+lowest price guaranteed buy now,Spam
+you won a free gift card,Spam
+make money from home fast,Spam
+final notice claim your reward now,Spam
+meeting at 10 am tomorrow,Primary
+please review the project report,Primary
+lunch with the team today,Primary
+can we reschedule the call,Primary
+see attached notes from class,Primary
+happy birthday have a great day,Primary
+dinner at home tonight,Primary
+assignment due on friday,Primary
+thanks for your help yesterday,Primary
+schedule the project meeting,Primary
+are you free for a call this afternoon,Primary
+the report is ready for review,Primary
+let us catch up over coffee,Primary
+please send the meeting agenda,Primary
+reminder team standup at 9 am,Primary
+notes from yesterday's lecture attached,Primary
+can you share the project files,Primary
+see you at the gym tomorrow,Primary
+the exam schedule is posted,Primary
+thanks for the update on the budget,Primary
+summer sale save thirty percent on shoes,Promotions
+your weekend coupon code is ready,Promotions
+new arrivals shop the spring collection,Promotions
+today only free shipping on your order,Promotions
+members get early access to the sale,Promotions
+buy two items and get one free,Promotions
+special offer on your favorite products,Promotions
+our storewide clearance ends tonight,Promotions
+earn double rewards points this week,Promotions
+your monthly deals and discounts are here,Promotions
+limited time discount for subscribers,Promotions
+check out the latest deals from our store,Promotions
+save on your next online purchase,Promotions
+exclusive member pricing starts today,Promotions
+holiday gift guide and special offers,Promotions
+refer a friend and get a shopping credit,Promotions
+your promotional code expires tomorrow,Promotions
+bundle offer available while supplies last,Promotions
+new customer discount on your first order,Promotions
+see this week's featured products,Promotions
+alex commented on your photo,Social
+you have a new friend request,Social
+sam mentioned you in a group post,Social
+your event invitation was accepted,Social
+three new messages in your community,Social
+see what your friends shared today,Social
+you were tagged in a new picture,Social
+your connection request was approved,Social
+join the discussion in your local group,Social
+new follower started following your profile,Social
+your friend replied to your comment,Social
+upcoming birthday reminders from friends,Social
+someone shared a post with you,Social
+your community has a new announcement,Social
+photo album shared by your family,Social
+new activity in the neighborhood group,Social
+you have an invitation to connect,Social
+your post received a new comment,Social
+see recent updates from your network,Social
+event reminder from your social group,Social
+your package shipped and is on the way,Updates
+receipt for your recent order,Updates
+flight check in is now available,Updates
+your account password was changed,Updates
+monthly bank statement is ready,Updates
+appointment confirmation for next week,Updates
+delivery scheduled for tomorrow,Updates
+security alert for your account login,Updates
+order confirmation and tracking details,Updates
+your subscription renewal is confirmed,Updates
+travel itinerary for your upcoming trip,Updates
+payment received for your invoice,Updates
+ticket confirmation for the concert,Updates
+your service request has been updated,Updates
+weekly activity summary for your account,Updates
+reservation confirmed for two guests,Updates
+your verification code is 482913,Updates
+policy update effective next month,Updates
+the monthly statement is now available,Updates
+confirmation of your registration,Updates
+delete these duplicate draft messages,Trash
+please remove this old email from my inbox,Trash
+discard the outdated meeting invitation,Trash
+move this unwanted newsletter to trash,Trash
+delete the expired notification,Trash
+remove this message after reading,Trash
+this email is no longer needed,Trash
+clear out these old automated alerts,Trash
+discard the duplicate order confirmation,Trash
+please delete the message from last year,Trash
+remove this obsolete reminder,Trash
+send this unwanted message to the bin,Trash
+delete the old delivery update,Trash
+I do not need this notification anymore,Trash
+discard this outdated account alert,Trash
+remove the extra copy of this email,Trash
+please clear this old announcement,Trash
+delete this message from the archive,Trash
+this reminder is finished and can be removed,Trash
+move the old receipt email to trash,Trash
